@@ -1,0 +1,8 @@
+Titanium and Niobium both have the property that when subjected to a current through a bath of proper solution, they form an oxide layer.  This layer is extremely thin but has the wonderful property that it causes the surface to shimmer and reflect/refract light in a way that make the metal appear colored.  It's not paint or dye.  It interacts with the reflecting light to extract colors and make others appear.  Also magical is the fact that the perceived color changes as the thickiness of the dioxide grows, and one can control the the thickness by using different voltages.  Titanium properly dunked will react with the oxygen in the solution to form oxide, forming an ever-thicker layer until the resistance of the layer cancels the voltage.  
+
+<p>
+Higher voltages make thicker oxide which makes different colors.  My favorite titanium anodizing color chart is [here](https://monsterbolts.com/pages/anodized-titanium-color-chart).  The charts make it look like the voltages are the same for each color, but in real life, the actual voltages for each color depend on many variables such as: surface preparation, solution composition/temperature/purity, strength of the power supply, what happened to the metal prior to anodizing (e.g. pre-existing oxide layer) and probably others I haven't identified yet. 
+</p>
+
+<p>
+There is a very nice writeup by Urban EDC with much more detail [here](https://urbanedc.com/blogs/analog-field-guide/titanium-anodizing-how-it-works).  </p>
