@@ -1,4 +1,11 @@
 Welcome to the titanium-images wiki!  This will provide more details about my adventures in anodizing high resolution, full color images on titanium.
 
-Sections
+Sections:
+
+* Theory of anodizing titanium
+* Scientific method and experimentation
+* Building and using an anodizing rig
+* Laser ablation
+* "Separating" an image into layers for ablating
+
 
