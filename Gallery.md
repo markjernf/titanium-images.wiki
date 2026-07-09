@@ -3,6 +3,8 @@
 # Gallery
 
 Every piece below is shown with its finished photo next to the index sheet from that run -- the actual map of anodized layers that produced it. Nothing here is printed onto the metal: each color is its own anodize / laser-ablate / re-anodize cycle on titanium.
+<p>Remember these are 100mm (4") square, so if you want to simulate how they look in real life, make them abou that size on your screen.  The colors and shimmer effect don't photograph well.  I neglected to clean off a few spots some of these acquired from being on our kitchen 
+table.  Those clean off easily with Windex or isopropyl alcohol (IPA).
 
 
 <table>
