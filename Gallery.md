@@ -67,9 +67,11 @@ Every piece below is shown with its finished photo next to the index sheet from 
 * Not dithered pieces
   <tr>
     <td width="50%" align="center">
+      This is a "cricut" design I purchased from Etsy, for each layer subtracted the layer above it (very labor intensive because of artifacts from the subtraction), and anodized as solid shapes.
       <img width="100%" alt="IMG_2767-EDIT" src="https://github.com/user-attachments/assets/e7f197de-4444-4e90-87b7-eda2004f34c9" />
     </td>
     <td width="50%" align="center">
+      Intentionally blank
     </td>
   </tr>
 
@@ -78,10 +80,13 @@ Every piece below is shown with its finished photo next to the index sheet from 
 <table>
   <tr>
     <td width="50%" align="center">
+      Forgot to give the layers the proper offset in XCS.
       <img width="100%" alt="IMG_2768-EDIT" src="https://github.com/user-attachments/assets/cc29aa37-b8b0-4126-9017-68ed1243ea8b" />
     </td>
     <td width="50%" align="center">
-      <img width="100%" alt="_index" src="https://github.com/user-attachments/assets/9f7f1b38-467b-4cef-a965-9d16d81c75bd" />
+      Too dark, green almost disappeared.
+      <img width="100%" alt="IMG_2766-EDIT" src="https://github.com/user-attachments/assets/baf57569-9143-43b6-b2f9-cb0c4fda2b75" />
     </td>
   </tr>
 </table>
+
