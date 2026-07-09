@@ -4,20 +4,17 @@
 
 Every piece below is shown with its finished photo next to the index sheet from that run -- the actual map of anodized layers that produced it. Nothing here is printed onto the metal: each color is its own anodize / laser-ablate / re-anodize cycle on titanium.
 
-*My first AI-generated color piece*
 
 <table>
   <tr>
     <td width="50%" align="center">
+*My first AI-generated color piece*
       <img width="100%" alt="dragon" src="https://github.com/user-attachments/assets/3c3ae445-2bf4-470d-a5fb-0ba89bfa0c6d" />
     </td>
     <td width="50%" align="center">
       <img width="100%" alt="_index" src="https://github.com/user-attachments/assets/d08de5c5-8828-48a2-9df8-853ba47e3e90" />
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
     <td width="50%" align="center">
       <img width="100%" alt="IMG_2746-EDIT" src="https://github.com/user-attachments/assets/bb898ffa-8831-4809-b8b3-c8cfa16d55c0" />
@@ -31,10 +28,10 @@ Every piece below is shown with its finished photo next to the index sheet from 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img width="100%" alt="IMG_2746-EDIT" src="https://github.com/user-attachments/assets/bb898ffa-8831-4809-b8b3-c8cfa16d55c0" />
+      <img width="100%" alt="IMG_2763-EDIT" src="https://github.com/user-attachments/assets/0fc93188-de15-4411-b444-6d972ab00074" />
     </td>
     <td width="50%" align="center">
-      <img width="100%" alt="_index" src="https://github.com/user-attachments/assets/534fe79d-0c95-4cf5-b5ce-998dc10fdf9e" />
+      <img width="100%" alt="_index" src="https://github.com/user-attachments/assets/4c794168-02a1-4eb1-bd51-8323e887cee8" />
     </td>
   </tr>
 </table>
@@ -64,11 +61,6 @@ Every piece below is shown with its finished photo next to the index sheet from 
     </td>
   </tr>
 </table>
-
-<img width="2169" height="1933" alt="IMG_2763-EDIT" src="https://github.com/user-attachments/assets/0fc93188-de15-4411-b444-6d972ab00074" />
-
-<img width="1880" height="1880" alt="_index" src="https://github.com/user-attachments/assets/4c794168-02a1-4eb1-bd51-8323e887cee8" />
-
 
 <table>
   <tr>
