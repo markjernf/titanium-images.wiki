@@ -8,7 +8,7 @@ Every piece below is shown with its finished photo next to the index sheet from 
 <table>
   <tr>
     <td width="50%" align="center">
-*My first AI-generated color piece*
+      My first AI-generated color piece
       <img width="100%" alt="dragon" src="https://github.com/user-attachments/assets/3c3ae445-2bf4-470d-a5fb-0ba89bfa0c6d" />
     </td>
     <td width="50%" align="center">
@@ -45,24 +45,15 @@ Every piece below is shown with its finished photo next to the index sheet from 
        <img width="100%" alt="_index" src="https://github.com/user-attachments/assets/9b45fd8f-92da-4486-a0cb-ba86f7271b68" />
     </td>
   </tr>
-</table>
-
-
-
-*Anodized color photo*
-
-<table>
   <tr>
     <td width="50%" align="center">
+      Anodized color photo
       <img width="100%" alt="woman_and_dogs" src="https://github.com/user-attachments/assets/0f3f9aa2-232d-4fcd-b1e9-8e1b999b8745" />
     </td>
     <td width="50%" align="center">
       <img width="100%" alt="_index" src="https://github.com/user-attachments/assets/1ad2f93b-3154-426a-81b0-6a5a2e1151b4" />
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
     <td width="50%" align="center">
       <img width="100%" alt="alien" src="https://github.com/user-attachments/assets/9f12287f-ef41-4115-86a7-8fd61c3ab2d0" />
