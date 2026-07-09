@@ -23,9 +23,6 @@ Every piece below is shown with its finished photo next to the index sheet from 
       <img width="100%" alt="_index" src="https://github.com/user-attachments/assets/534fe79d-0c95-4cf5-b5ce-998dc10fdf9e" />
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
     <td width="50%" align="center">
       <img width="100%" alt="IMG_2763-EDIT" src="https://github.com/user-attachments/assets/0fc93188-de15-4411-b444-6d972ab00074" />
@@ -34,9 +31,6 @@ Every piece below is shown with its finished photo next to the index sheet from 
       <img width="100%" alt="_index" src="https://github.com/user-attachments/assets/4c794168-02a1-4eb1-bd51-8323e887cee8" />
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
     <td width="50%" align="center">
        <img width="100%" alt="IMG_2749-EDIT" src="https://github.com/user-attachments/assets/1363da9a-d410-493b-add2-983a11a3d686" />
@@ -68,10 +62,7 @@ Every piece below is shown with its finished photo next to the index sheet from 
   <tr>
     <td width="50%" align="center">
       This is a "cricut" design I purchased from Etsy, for each layer subtracted the layer above it (very labor intensive because of artifacts from the subtraction), and anodized as solid shapes.
-      <img width="100%" alt="IMG_2767-EDIT" src="https://github.com/user-attachments/assets/e7f197de-4444-4e90-87b7-eda2004f34c9" />
-    </td>
-    <td width="50%" align="center">
-      Intentionally blank
+      <img width="500%" alt="IMG_2767-EDIT" src="https://github.com/user-attachments/assets/e7f197de-4444-4e90-87b7-eda2004f34c9" />
     </td>
   </tr>
 
