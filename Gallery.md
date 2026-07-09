@@ -57,7 +57,28 @@ Every piece below is shown with its finished photo next to the index sheet from 
   <tr>
     <td width="50%" align="center">
       <img width="100%" alt="alien" src="https://github.com/user-attachments/assets/9f12287f-ef41-4115-86a7-8fd61c3ab2d0" />
-      <br><sub>Finished piece</sub>
+    </td>
+    <td width="50%" align="center">
+      <img width="100%" alt="_index" src="https://github.com/user-attachments/assets/9f7f1b38-467b-4cef-a965-9d16d81c75bd" />
+    </td>
+  </tr>
+</table>
+
+* Not dithered pieces
+  <tr>
+    <td width="50%" align="center">
+      <img width="100%" alt="IMG_2767-EDIT" src="https://github.com/user-attachments/assets/e7f197de-4444-4e90-87b7-eda2004f34c9" />
+    </td>
+    <td width="50%" align="center">
+    </td>
+  </tr>
+
+* Mistakes
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img width="100%" alt="IMG_2768-EDIT" src="https://github.com/user-attachments/assets/cc29aa37-b8b0-4126-9017-68ed1243ea8b" />
     </td>
     <td width="50%" align="center">
       <img width="100%" alt="_index" src="https://github.com/user-attachments/assets/9f7f1b38-467b-4cef-a965-9d16d81c75bd" />
