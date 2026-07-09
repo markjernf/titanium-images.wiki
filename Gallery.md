@@ -4,6 +4,8 @@
 
 Every piece below is shown with its finished photo next to the index sheet from that run -- the actual map of anodized layers that produced it. Nothing here is printed onto the metal: each color is its own anodize / laser-ablate / re-anodize cycle on titanium.
 
+*My first AI-generated color piece*
+
 <table>
   <tr>
     <td width="50%" align="center">
@@ -15,17 +17,15 @@ Every piece below is shown with its finished photo next to the index sheet from 
   </tr>
 </table>
 
-*Anodized color photo.*
+*Anodized color photo*
 
 <table>
   <tr>
     <td width="50%" align="center">
       <img width="100%" alt="woman_and_dogs" src="https://github.com/user-attachments/assets/0f3f9aa2-232d-4fcd-b1e9-8e1b999b8745" />
-      <br><sub>Finished piece</sub>
     </td>
     <td width="50%" align="center">
       <img width="100%" alt="_index" src="https://github.com/user-attachments/assets/1ad2f93b-3154-426a-81b0-6a5a2e1151b4" />
-      <br><sub>Index sheet -- every anodized layer that went into this piece</sub>
     </td>
   </tr>
 </table>
@@ -33,12 +33,11 @@ Every piece below is shown with its finished photo next to the index sheet from 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="alien/alien.jpg" alt="Alien -- finished piece" width="100%">
+      <img width="100%" alt="alien" src="https://github.com/user-attachments/assets/9f12287f-ef41-4115-86a7-8fd61c3ab2d0" />
       <br><sub>Finished piece</sub>
     </td>
     <td width="50%" align="center">
-      <img src="alien/_index.png" alt="Alien -- index sheet" width="100%">
-      <br><sub>Index sheet -- every anodized layer that went into this piece</sub>
+      <img width="100%" alt="_index" src="https://github.com/user-attachments/assets/9f7f1b38-467b-4cef-a965-9d16d81c75bd" />
     </td>
   </tr>
 </table>
