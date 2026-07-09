@@ -1,7 +1,8 @@
 
+
 # Gallery
 
-Every piece below is shown with its finished photo next to the index sheet from that run -- the actual map of anodized layers that produced it. Nothing here is printed or filtered onto the metal: each color is its own anodize / laser-ablate / re-anodize cycle on titanium.
+Every piece below is shown with its finished photo next to the index sheet from that run -- the actual map of anodized layers that produced it. Nothing here is printed onto the metal: each color is its own anodize / laser-ablate / re-anodize cycle on titanium.
 
 <table>
   <tr>
@@ -19,11 +20,11 @@ Every piece below is shown with its finished photo next to the index sheet from 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="woman_and_dogs/woman_and_dogs.jpg" alt="Woman And Dogs -- finished piece" width="100%">
+      <img width="100%" alt="woman_and_dogs" src="https://github.com/user-attachments/assets/0f3f9aa2-232d-4fcd-b1e9-8e1b999b8745" />
       <br><sub>Finished piece</sub>
     </td>
     <td width="50%" align="center">
-      <img src="woman_and_dogs/_index.png" alt="Woman And Dogs -- index sheet" width="100%">
+      <img width="100%" alt="_index" src="https://github.com/user-attachments/assets/1ad2f93b-3154-426a-81b0-6a5a2e1151b4" />
       <br><sub>Index sheet -- every anodized layer that went into this piece</sub>
     </td>
   </tr>
