@@ -63,7 +63,7 @@ table.  Those clean off easily with Windex or isopropyl alcohol (IPA).
 # Not dithered pieces
   <tr>
     <td width="50%" align="center">
-      This is a "cricut" design I purchased from Etsy, for each layer subtracted the layer above it (very labor intensive because of artifacts from the subtraction), and anodized as solid shapes.
+      <p>This is a "cricut" design I purchased from Etsy, for each layer subtracted the layer above it (very labor intensive because of artifacts from the subtraction), and anodized as solid shapes.</p>
       <img width="50%" alt="IMG_2767-EDIT" src="https://github.com/user-attachments/assets/e7f197de-4444-4e90-87b7-eda2004f34c9" />
     </td>
   </tr>
