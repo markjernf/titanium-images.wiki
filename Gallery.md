@@ -60,7 +60,7 @@ table.  Those clean off easily with Windex or isopropyl alcohol (IPA).
   </tr>
 </table>
 
-* Not dithered pieces
+# Not dithered pieces
   <tr>
     <td width="50%" align="center">
       This is a "cricut" design I purchased from Etsy, for each layer subtracted the layer above it (very labor intensive because of artifacts from the subtraction), and anodized as solid shapes.
@@ -68,7 +68,7 @@ table.  Those clean off easily with Windex or isopropyl alcohol (IPA).
     </td>
   </tr>
 
-* Mistakes
+# Mistakes
 
 <table>
   <tr>
@@ -82,4 +82,6 @@ table.  Those clean off easily with Windex or isopropyl alcohol (IPA).
     </td>
   </tr>
 </table>
+
+More mistakes to come.
 
