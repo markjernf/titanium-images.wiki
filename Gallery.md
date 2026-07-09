@@ -77,7 +77,7 @@ table.  Those clean off easily with Windex or isopropyl alcohol (IPA).
       <img width="100%" alt="IMG_2768-EDIT" src="https://github.com/user-attachments/assets/cc29aa37-b8b0-4126-9017-68ed1243ea8b" />
     </td>
     <td width="50%" align="center">
-      Too dark, green almost disappeared.
+      Too dark (too much bronze/brown in the separation).
       <img width="100%" alt="IMG_2766-EDIT" src="https://github.com/user-attachments/assets/baf57569-9143-43b6-b2f9-cb0c4fda2b75" />
     </td>
   </tr>
