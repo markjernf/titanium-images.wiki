@@ -28,6 +28,18 @@ Every piece below is shown with its finished photo next to the index sheet from 
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="50%" align="center">
+       <img width="100%" alt="IMG_2749-EDIT" src="https://github.com/user-attachments/assets/1363da9a-d410-493b-add2-983a11a3d686" />
+    </td>
+    <td width="50%" align="center">
+       <img width="100%" alt="_index" src="https://github.com/user-attachments/assets/9b45fd8f-92da-4486-a0cb-ba86f7271b68" />
+    </td>
+  </tr>
+</table>
+
+
 
 *Anodized color photo*
 
