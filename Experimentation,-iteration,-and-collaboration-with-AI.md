@@ -29,7 +29,37 @@ At this point, I started wondering if I could do half-tone style color images.  
 
 I discovered cricut SVG files on Etsy that were designed for cutting and stacking layers of colored paper to form images.  The designs were well suited to the anodizing concept, but I was concerned about the effect of re-ablating areas where the designs overlapped, so I went to a lot of trouble (with AI helping me learn Affinity) to subtract each higher layer from the layer below it.  This way, I only ablated any given area once.  This subtraction operation caused a lot of artifacts (stray lines and shapes), and cleaning that up was labor-intensive.  It turns out, I probably didn't need to expend that effort because ablating areas repeatedly on the dithered images seems ok.  But maybe it did matter for the cricut art; the only two I did had no overlap.
 
-I'm a software engineer, but AI is way faster than I am at writing the python scripts we use, and it knows a lot about the vast arrage of modules available in the very righ python world, including some extremely sophisticated image processing tools.  Just finding and learning how to use the image processing modules would have taken me months, but AI got things going in days.  I arbitrarily chose a photo I took of some flowers in Boston Garden and experimented with python analyzing the image and producing layers for colors I could anodize.  I was surprised how readily Gemini latched onto the concept, and even the early attempts showed some promise.  But even after careful refinement I wound up with the "muddy mistake" in the gallery.  
+I'm a software engineer, but AI is way faster than I am at writing the python scripts we use, and it knows a lot about the vast arrage of modules available in the very righ python world, including some extremely sophisticated image processing tools.  Just finding and learning how to use the image processing modules would have taken me months, but AI got things going in days.  I arbitrarily chose a photo I took of some flowers in Boston Garden and experimented with python analyzing the image and producing layers for colors I could anodize.  I was surprised how readily Gemini latched onto the concept, but the preview image showed that early attempts were clearly not working.  I became a bit obsessed with solving this challenge, and I woke up one night at 4 AM with the inspiration that we could look at this as a "subtractive" process in which we start with a solid-colored sheet and successively remove existing color to add the next one.  I wrote a long prompt for Gemini repeating the new concept several times in different ways.  Gemini responded that it was good idea and made a new script to implement that.  That night was probably the most creative time in this whole project, both for me and for AI.  The concept worked, and I wound up with the "muddy mistake" in the gallery.  What I didn't know was that most of the muddiness was the result of me not knowing how to tweak the balance of the colors and the colors not matching up well the the available palette.
+
+I decide to regroup and see what would happen with a hybrid approach mixing SVG shapes with dithered PNGs.  That didn't go well.  I switched gears to different theories of how to calcluate the PNGs (using Claude this time because it seemed to be catching up on the concepts involved in my project), but those always devolved into hand-tweaking a bunch of parameters in the script to try to draw out missing colors and finding that the ajustments had undesirable effects.  You can see some of the not-so-great results in the gallery.  
+
+I decided to go back to the "subtractive" approach and had Claude write a new, more sophisticaed script building on the original one but adding some "back to general principles" (our mantra in this time) ways to adjust the separation to get more successful PNG ablation masks.  After some refinement of this (working with the proof and _index files the script produces, I decided to also try using AI image generation to make an image that only had colors that I could achieve anodizing titanium.  I was surprised that Nano Banana in Gemini actually understood that and produced the golden dragon image for me which nearly perfectly complied with my "only use hues I can achieve anodizing titanium" request.  I tweaked the image a bit in AI, ran the new separation script on it, and did the five dunks.  The results far exceeded my expectations.
+
+# Refinements and discoveries
+
+I realized I can tell AI to only use a subset of the colors titanium can produce with anodizing.  I made a shiny metal steampunk crank turner image using only three colors: gold/yellos, silver, and brown/bronze.  
+
+I am using Nano Banana 2 now to produce 2048 x 2048 images which more closely matches the number of dots on the 100mm square sheets.  4096 x 4096 didn't make much difference.  Upscaling the image resolution in a separate tool didn't make any difference I could see.
+
+I had Claude add sharpening to the script, and that actually made a very nice improvement.  I may try the dragon with sharpening.
+
+I find that using magenta as an actual color in a main subject doesn't look good (see the darker jungle scene with the bird).  Claude agrees that there is something fundamentally different about magenta that causes this, so now I only use magenta as a blending color, and I am tending to use pink more than magenta.
+
+I tried making the snake image more vibrant by cutting down on the brown and silver and turning up saturation of the colors.  It got more vibrant, but the loss of "depth" actually made the image less appealing.
+
+Having lots of brown/bronze is ok in the right image.
+
+With a lot of AI prompts to adjust green in a photo, I was able to get the photograph of the womand her dogs to have good green.
+
+It's fun making and ajusting silly images using AI, but it's also time-consuming.
+
+Claude can actually "look" at images and make excellent observations about them.  It can analyze an image, the index for it, a manifest file with the settings used, and then make suggestions for changing the image and/or adjusting script parameters to get better results on metal.  At first, Claude was clearly better at this than I, but I have gotten better, and in the past few Claude has endorsed my settings and admitted mine were better.  I was impressed when Claude (Opus 4.8) was resourceful enough to run the separation script itself on the uploaded image to try different settings or the effect of proposed changes to the script.
+
+## AI partnership
+
+I have learned a lot about AI prompt engineering and how to leverage strengths of AI and use the right AI for different tasks, sometimes even asking multiple LLMs to get second opinions.
+
+I never would have been able to accomplish this as quickly as I did without my AI collaborators.  With their expert (and only occasionally wrong) information and ideas, it only took me a few months to learn what would have taken years otherwise (unless of course, I managed to find human experts to help me).  But I don't know if I would have stuck with the project if progress had been that much slower.
 
 
 
