@@ -1,0 +1,12 @@
+## What got me started
+
+I bought an xTool F1.  I chose it largely because it works well with metal and other materials, and the price wasn't astronomical.  
+I decided to live with its limitation of 5.9" x 5.9" working area, figuring I could buy the add-on that extends one dimension and/or the add-on for cylindrical work.  I happily learned how to oxidize various types of metal, burn leather, burn wood, engrave basalt and shale, etc.  I consulted AI (mostly Gemini at first because it seemed the most knowledgeable about such activities at the time) to learn about settings, materials (e.g. what is different about the different types of leather, how that affects burning them, and how to treat leather after engraving it).  I found the metal the most rewarding because the material was less variable and therefore easier for managing laser settings.
+
+One day, I asked AI what else I could do with metal, and it suggested coloring it with oxided.  I experimented heating brass (oven wouldn't get hot enough, so I fried it and managed to color the pan about as much as the brass (but not very much).  I got some colors on steel with the IR laser, but I didn't manage to get consistent results, especially since the angle of the laser made a huge difference.  The F1 is a galvo laser which moves the laser beam with mirrors instead of moving the laser, and at the corners a shiny metal surface reflects more of the beam than elsewhere which affected the temperature which affected the oxide layer.
+
+I can't remember exactly how it came up, but one day Gemini suggested that I could anodize titanium, ablate it, and then anodize a second color.  I remember thinking that sounded like alchemy.  I had no idea just how much it would feel like alchemy to me.  I decided to learn how to do this.
+
+## Learning to anodize
+
+Learning about anodizing from Gemini and having several lengthy conversations about appropriate materials, dimensions, and practices, I built a "rig" to use to to dunk my 100mm x 100mm sheets in a solution with a positive voltage on the plate and stainless sheets nearby at ground. Wiki page about the rig.  This rig worked surprisingly well from the beginning, and I'm still using it withoug modification.
