@@ -60,7 +60,7 @@ table.  Those clean off easily with Windex or isopropyl alcohol (IPA).
   </tr>
 </table>
 
-# Not dithered pieces
+# Not dithered
   <tr>
     <td width="50%" align="center">
       <p>This is a "cricut" design I purchased from Etsy, for each layer subtracted the layer above it (very labor intensive because of artifacts from the subtraction), and anodized as solid shapes.</p>
@@ -79,6 +79,41 @@ table.  Those clean off easily with Windex or isopropyl alcohol (IPA).
     <td width="50%" align="center">
       Too dark (too much bronze/brown in the separation).
       <img width="100%" alt="IMG_2766-EDIT" src="https://github.com/user-attachments/assets/baf57569-9143-43b6-b2f9-cb0c4fda2b75" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      Experimenting with color in an image that didn't fit the anodizing palette.
+      <img width="100%" alt="IMG_2776-EDIT" src="https://github.com/user-attachments/assets/885ec3a3-b9c5-4a41-9151-7050e4ac859b" />
+    </td>
+    <td width="50%" align="center">
+      More experimenting with color.
+      <img width="100%" alt="IMG_2773-EDIT" src="https://github.com/user-attachments/assets/180a912e-8843-424a-863d-73999da48282" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      Still more experimenting with color.
+    <img width="100%" alt="IMG_2772-EDIT" src="https://github.com/user-attachments/assets/129ae7a0-6d48-435b-bea9-8c02fef61af8" />
+    </td>
+    <td width="50%" align="center">
+      Even more experimenting with color.  There was another with a lot of magenta, but my daughter has it because she loved the "happy accident".  :-)
+      <img width="100%" alt="IMG_2769-EDIT" src="https://github.com/user-attachments/assets/f6a22ed3-2780-47bf-bccd-86a43d34c9f4" />
+    </td>
+  </tr>
+
+
+
+
+
+  <tr>
+    <td width="50%" align="center">
+      Forgot to give the layers the proper offset in XCS.
+      <img width="100%" alt="IMG_2771-EDIT" src="https://github.com/user-attachments/assets/49ef409b-6f11-4424-a55f-5555ce07cf08" />
+    </td>
+    <td width="50%" align="center">
+      Found out that clear coat squelches the shimmer, creates hot spots, and has ripples when I spray too thickly.      
+      <img width="100%" alt="IMG_2777-EDIT" src="https://github.com/user-attachments/assets/c898b2dc-e089-4191-995c-6cc754fe8dd0" />
     </td>
   </tr>
 </table>
