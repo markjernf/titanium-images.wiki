@@ -70,6 +70,8 @@ table.  Those clean off easily with Windex or isopropyl alcohol (IPA).
 
 # Mistakes
 
+I sanded the worst of them.  I learned from all of them.
+
 <table>
   <tr>
     <td width="50%" align="center">
@@ -83,12 +85,13 @@ table.  Those clean off easily with Windex or isopropyl alcohol (IPA).
   </tr>
   <tr>
     <td width="50%" align="center">
-      Experimenting with color in an image that didn't fit the anodizing palette.
-      <img width="100%" alt="IMG_2776-EDIT" src="https://github.com/user-attachments/assets/885ec3a3-b9c5-4a41-9151-7050e4ac859b" />
+      Experimenting with color in an image that didn't fit the anodizing palette.  This was the first and best one, but muddy and not
+      very vibrant.
+      <img width="100%" alt="IMG_2773-EDIT" src="https://github.com/user-attachments/assets/180a912e-8843-424a-863d-73999da48282" />
     </td>
     <td width="50%" align="center">
       More experimenting with color.
-      <img width="100%" alt="IMG_2773-EDIT" src="https://github.com/user-attachments/assets/180a912e-8843-424a-863d-73999da48282" />
+      <img width="100%" alt="IMG_2776-EDIT" src="https://github.com/user-attachments/assets/885ec3a3-b9c5-4a41-9151-7050e4ac859b" />
     </td>
   </tr>
   <tr>
@@ -101,11 +104,6 @@ table.  Those clean off easily with Windex or isopropyl alcohol (IPA).
       <img width="100%" alt="IMG_2769-EDIT" src="https://github.com/user-attachments/assets/f6a22ed3-2780-47bf-bccd-86a43d34c9f4" />
     </td>
   </tr>
-
-
-
-
-
   <tr>
     <td width="50%" align="center">
       Forgot to give the layers the proper offset in XCS.
@@ -118,5 +116,4 @@ table.  Those clean off easily with Windex or isopropyl alcohol (IPA).
   </tr>
 </table>
 
-More mistakes to come.
-
+I expect there will be more mistakes.  
