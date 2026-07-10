@@ -7,6 +7,6 @@ Sections:
 * Building and using an anodizing rig
 * Laser ablation
 * "Separating" an image into layers for ablating
-* Gallery
+* [Gallery](https://github.com/markjernf/titanium-images/wiki/Gallery)
 
 
