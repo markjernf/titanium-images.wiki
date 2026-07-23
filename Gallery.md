@@ -106,7 +106,7 @@ I sanded the worst of them.  I learned from all of them.
   </tr>
   <tr>
     <td width="50%" align="center">
-      Forgot to give the layers the proper offset in XCS.
+      More struggles with colors.  Some day I'll try this image again with the more sophisticated separation.  I expect it will work better.
       <img width="100%" alt="IMG_2771-EDIT" src="https://github.com/user-attachments/assets/49ef409b-6f11-4424-a55f-5555ce07cf08" />
     </td>
     <td width="50%" align="center">
@@ -116,4 +116,4 @@ I sanded the worst of them.  I learned from all of them.
   </tr>
 </table>
 
-I expect there will be more mistakes.  
+I expect there will be more mistakes.  :-)
