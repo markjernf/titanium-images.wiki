@@ -1,5 +1,7 @@
 Welcome to the titanium-images wiki!  Here are more details about my adventures in anodizing high resolution, full color images on titanium.
 
+This documentation is probably incomplete, may be confusing, and may even have errors or obsolete information.  If you find something that needs fixing or improving, please let me know.
+
 Sections:
 
 * [Theory of anodizing titanim](https://github.com/markjernf/titanium-images/wiki/Theory-of-anodizing-titanium)
