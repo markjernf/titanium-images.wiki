@@ -16,3 +16,5 @@ I used normal wood screws to fasten the wooden part to the taller ends of the ch
 
 I added wooden cross braces that reach the side of my anodizing tank, and I use a silicone band around the edge of the tank to hold it in place.
 
+To hold the sheet while anodizing, I made hangers out of titanium wire (I used 1mm, GR1, readily available for making jewelry).  Titanium wire is hard to bend, but in the end that's an advantage because it makes great springs to loop around and clamp onto the sheets.  With a little practice, I was able to make loops with points on top and bottom that are the right length that they need to be compressed slightly to fit onto the sheets and then grip them at top and bottom.  I use two of these loops and I then hook other wires into smaller loops on the spring loops and then hang on the copper wire.  This hanging mechanism is secure enough but doesn't leave marks on the sheet.  Other possibilities are using titanium alligator clips or drilling a hole in the sheet.  I like my solution because it pretty much leaves no marks on the piece yet reliably makes good electrical contact. 
+
