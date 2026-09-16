@@ -10,4 +10,9 @@ I sliced up a plastic cutting board for the parts that go in the solution.  I fo
 
 I drilled holes on the long sides of the anodizing chamber and used titanium wire to "sew" 302 stainless steel screen as flat as possible on the sides.  AI vacillated a bit about having stainless steel in the solution long term, but it was way less expensive than titanium (if I could even find a non-coated titanium option that would let flow through it), and I've been using it for months now and it's working great.  I drilled holes in the long sides before sewing the screen on (would drill more for next time).  I carefully routed the titanium wires together and then to a spot where they're fastened to the wood part so I can connect my power supply negative lead outside the solution.  
 
-I used cable ties with aligned holes in the ends and sides of the chamber to tie it together.  At AI's suggestion, I'm watching the cable ties to see if the TSP degrades them.  So far, they're holding up fine.
+I used cable ties with aligned holes at the edges of the ends and sides of the chamber to tie it together.  At AI's suggestion, I'm watching the cable ties to see if the TSP degrades them.  So far, they're holding up fine.
+
+I used normal wood screws to fasten the wooden part to the taller ends of the chamber.  At either end, I put a V notch in the wood to receive a dowel that I use for hanging the piece.  I attached thick copper wire to the dowel with a loop of it hanging down towards the bath and a place to attach the positive lead from my power supply. I hang the sheet from the loop. It's handy having soft copper loop that I can bend to make small adjustments to the height of the piece (want it just above the magnetic stirrer).  When dunking, I hang the piece from the copper wire and place it in the V notches.  This suspends the piece in the solution positioned correctly every time.
+
+I added wooden cross braces that reach the side of my anodizing tank, and I use a silicone band around the edge of the tank to hold it in place.
+
