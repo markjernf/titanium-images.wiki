@@ -10,7 +10,7 @@ I can't remember exactly how it came up, but one day Gemini suggested that I cou
 
 ## Learning to anodize
 
-Learning about anodizing from Gemini and having several lengthy conversations about appropriate materials, dimensions, and practices, I built a "rig" to use to to dunk my 100mm x 100mm sheets in a solution with a positive voltage on the plate and stainless sheets nearby at ground. Wiki page about the rig.  This rig worked surprisingly well from the beginning, and I have a few ideas for improvement, but I'm still using it without modification.
+Learning about anodizing from Gemini and having several lengthy conversations about appropriate materials, dimensions, and practices, I built a "rig" to use to to dunk my 100mm x 100mm sheets in a solution with a positive voltage on the plate and stainless sheets nearby at ground. [Wiki page about the rig](https://github.com/markjernf/titanium-images/wiki/Building-and-using-my-anodizing-rig).  This rig worked surprisingly well from the beginning, and I have a few ideas for improvement, but I'm still using it without modification.
 
 My first attempt to anodize was an almost complete failure, except for what I learned from it.  I believe every experiment is a success if I learn from it.  I had no idea how fast the process should be, and I decided to work in steps to see the different colors.  What I didn't realize was that anodizing depends a lot on metal preparation which I had not done.  Wiki page about surface preparation.  I was trying to anodize mill scale which was doomed from the start.  I got a few interesting results, but spent four hours to get a slightly opalescent disorganized anodization.  Later consultation with AI revealed that the anodizing should go *much* faster than that.
 
