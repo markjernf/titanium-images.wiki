@@ -6,7 +6,8 @@ Sections:
 
 * [Theory of anodizing titanim](https://github.com/markjernf/titanium-images/wiki/Theory-of-anodizing-titanium)
 * [Experimentation, iteration, and collaboration with AI](https://github.com/markjernf/titanium-images/wiki/Experimentation,-iteration,-and-collaboration-with-AI)
-* Building and using an anodizing rig
+* Building and using my anodizing rig
+* The cooling system
 * Preparing the metal
 * [Laser ablation](https://github.com/markjernf/titanium-images/wiki/Laser-ablation)
 * "Separating" an image into layers for ablating
