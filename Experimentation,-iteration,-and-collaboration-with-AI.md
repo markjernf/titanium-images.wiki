@@ -20,7 +20,7 @@ Eventually, I succeeded in getting decent colors at lower voltages.  Over time, 
 
 ## Laser settings
 
-From my adventures engraving leather, I had already learned about test grids.  I used grids and repeated experiments to dial in appropriate settings for F1 and anodized oxide.  This took a long time, especially figuring out ablation settings because of the time required to prepare and anodize the metal.  Wiki page about settings.
+From my adventures engraving leather, I had already learned about test grids.  I used grids and repeated experiments to dial in appropriate settings for F1 and anodized oxide.  This took a long time, especially figuring out ablation settings because of the time required to prepare and anodize the metal.
 
 ## Multi color
 
