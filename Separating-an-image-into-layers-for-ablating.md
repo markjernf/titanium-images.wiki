@@ -1,4 +1,4 @@
-# Why a separator and what is it?
+## Why a separator and what is it?
 
 My images are technically dithered mosaics.  Each dot can only have one thickness oxide and therefore can only have one color (e.g. no halftone blending at the same dot like color newsprint does).  The reason my images look like they have many colors even though they are made up of 10 or fewer actual colors is because those few colors are blended (dithered) together in nearly infinite combinations and densities.  My xTool F1 laser can resolve 508 DPI, so those dots are very small, and at arms length they blend together very nicely if dithered properly.
 
@@ -8,7 +8,7 @@ Determining the areas to ablate for each layer/color/voltage is what I call "sep
 
 The separator script has been through countless iterations for feature additions, bug fixes, and general refactoring. I consider it quite robust at this point and am very grateful that AI wrote all that code so quickly and effectively.  I can write code, but I am happy to spend that time on other pursuits.  Just learning how to use the Python image libraries would have taken me a very long time.  I have a collection of other utility scripts to go along with the separator and for experiments and calibrations.
 
-# Steps to separate an image
+## Steps to separate an image
 
 First I need a source image.  Getting one that fits the titanium palette reasonably well is important.  There is no oxide thickness that produces red, so an image with red in it starts at a disadvantage.  The darkest oxide color is brown, so images with black are also at a disadvantage.  Likewise, the closest to white that oxide can produce is silver which looks more like pewter.  So images with bright brights and dark darks don't do as well.  
 
@@ -20,7 +20,7 @@ Sometimes I spend hours tweaking the various parameters trying to find the best 
 
 Another recent discovery is that depending on the densities of layers related to each other, that proof image could lie about what will actually happen on the metal.  Specifically, ablating individual or sparse dots remove more than just one 508 DPI dot.  Since brown is the last color and it generally has a lot of lines or shading to carry, it often came out too strong on the metal after the proof looked fine.  A new "dot gain" feature accurately simulates this over-ablation and predicts what it will look like on metal.  For this to be accurate, I had to measure the over-ablation: with my current ablation settings, it seems to be 1.6.  Even better than the prediction of what the actual metal result will look like is the compensation.  This feature adjusts dot densities to achieve the desired image appearance taking into account the fact that over-ablation happens.  After turning on that feature, the metal prediction looks much more like the source and the best part is that so does the result on metal.  My wife smiled and said "That's nice.", but I think she was bemused and a little puzzled by how excited I was about this when I first saw it work.
 
-# The result of the separation
+## The result of the separation
 
 The output of the separator is a collection of PNG files carefully calculated to match the F1 laser's 508 DPI for my 94mm x 94mm images on the 100mm square sheets.  I use a wonderful utility Claude made for me to assemble those PNG images into an xcs file for me to use in xTool Creative Suite that is completely ready to go, complete with names and all laser settings.  The script also reports statistics about the separation and records the options used to generate it.   
 
