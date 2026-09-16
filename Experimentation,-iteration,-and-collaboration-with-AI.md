@@ -60,6 +60,8 @@ Claude can actually "look" at images and make excellent observations about them.
 
 Cooler bath temperatures and very careful control of all the other variables make more robust anodized layers.  I have done as many as nine dunks without the original green layer suffering appreciably. 
 
+Controlling the temperature of the bath precisely allows me to dial in the voltage for the desired color without guesswork.  [Wiki page about bath temperature control](https://github.com/markjernf/titanium-images/wiki/The-anodizing-tank-and-cooling-system)
+
 More recently, I have had three big breakthroughs:
 
 1. We have developed a "colorimetric" separation engine that at first was frustrating but after tuning the "palette" (colors I tell the software each voltage will produce on the metal - still a work in progress but pretty close now) now produces much more accurately colored results than the older "demand" engine.  I doubt I'll go back to the demand engine and may remove it from the separator script.
