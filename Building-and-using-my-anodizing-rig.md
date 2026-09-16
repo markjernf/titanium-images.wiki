@@ -1,0 +1,13 @@
+I had long discussions with Gemini about the requirements for my anodizing rig and then discovered more on my own through trial and error.  Here are the most important characteristics:
+
+1. Electrically safe (the power supply goes up to 120V, 3A, and I routinely use 91V, 3A.  That can give a good jolt and is potentially dangerous.
+2. Nothing that reacts with the TSP solution or the voltage.
+3. Anodes larger than the piece being anodized and parallel to it so there is a uniform electrical field.
+4. Allow circulation of solution.  This is the one part I modified after the initial build: drilling more holes in the ends so solution can flow more freely to help maintain stable temperature that matches the temperature of the rest of the solution container.
+5. A way to safely dunk, suspend, and extract the piece from the solution.
+
+I sliced up a plastic cutting board for the parts that go in the solution.  I found myself coughing a little and quickly realized I needed a special mask to keep the particles from cutting and drilling it out of my lungs.  The board sticks out of the water on the ends so I could attach the upper part which I fashioned from wood which is easier for me to work with.  I have a wood shop.  
+
+I drilled holes on the long sides of the anodizing chamber and used titanium wire to "sew" 302 stainless steel screen as flat as possible on the sides.  AI vacillated a bit about having stainless steel in the solution long term, but it was way less expensive than titanium (if I could even find a non-coated titanium option that would let flow through it), and I've been using it for months now and it's working great.  I drilled holes in the long sides before sewing the screen on (would drill more for next time).  I carefully routed the titanium wires together and then to a spot where they're fastened to the wood part so I can connect my power supply negative lead outside the solution.  
+
+I used cable ties with aligned holes in the ends and sides of the chamber to tie it together.  At AI's suggestion, I'm watching the cable ties to see if the TSP degrades them.  So far, they're holding up fine.
