@@ -2,6 +2,8 @@ Welcome to the titanium-images wiki!  Here are more details about my adventures 
 
 This documentation is probably incomplete, may be confusing, and may even have errors or obsolete information.  If you find something that needs fixing, improving, or additional information, please let me know.
 
+I recommend reading all the pages before you start building stuff. 
+
 Sections:
 
 * [Theory of anodizing titanim](https://github.com/markjernf/titanium-images/wiki/Theory-of-anodizing-titanium)
