@@ -12,6 +12,6 @@ Sections:
 * [The anodizing tank and cooling system](https://github.com/markjernf/titanium-images/wiki/The-anodizing-tank-and-cooling-system)
 * [Preparing the metal](https://github.com/markjernf/titanium-images/wiki/Preparing-the-metal)
 * [Laser ablation](https://github.com/markjernf/titanium-images/wiki/Laser-ablation)
-* "Separating" an image into layers for ablating
+* ["Separating" an image into layers for ablating](https://github.com/markjernf/titanium-images/wiki/Separating-an-image-into-layers-for-ablating)
 * Making an image on metal
 * [Gallery](https://github.com/markjernf/titanium-images/wiki/Gallery)
