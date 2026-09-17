@@ -2,7 +2,7 @@ I had long discussions with Gemini about the requirements for my anodizing rig a
 
 1. Electrically safe (the power supply goes up to 120V, 3A, and I routinely use 91V, 3A.  That can give a good jolt and is potentially dangerous.
 2. Nothing that reacts with the TSP solution or the voltage.
-3. Anodes larger than the piece being anodized and parallel to it so there is a uniform electrical field.
+3. Cathodes larger than the piece being anodized and parallel to it so there is a uniform electrical field.
 4. Allow circulation of solution.  This is the one part I modified after the initial build: drilling more holes in the ends so solution can flow more freely to help maintain stable temperature that matches the temperature of the rest of the solution container.
 5. A way to safely dunk, suspend, and extract the piece from the solution.
 
