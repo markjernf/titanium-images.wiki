@@ -22,5 +22,9 @@ Another recent discovery is that depending on the densities of layers related to
 
 ## The result of the separation
 
-The output of the separator is a collection of PNG files carefully calculated to match the F1 laser's 508 DPI for my 94mm x 94mm images on the 100mm square sheets.  I use a wonderful utility Claude made for me to assemble those PNG images into an xcs file for me to use in xTool Creative Suite that is completely ready to go, complete with names and all laser settings.  The script also reports statistics about the separation and records the options used to generate it.   
+The output of the separator is a collection of PNG files carefully calculated to match the F1 laser's 508 DPI for my 94mm x 94mm images on the 100mm square sheets.  I use a wonderful utility Claude made for me to assemble those PNG images into an xcs file for me to use in xTool Creative Suite that is completely ready to go, complete with names and all laser settings.  The script also reports statistics about the separation and records the options used to generate it.  
+
+## The scripts
+
+I seek collaborators.  If you are interested in trying this, let me know how to contact you in the discussions, and I'll share the scripts with you. 
 
